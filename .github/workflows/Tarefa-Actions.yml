@@ -18,5 +18,15 @@ jobs:
         cache: 'npm'
     - name: Instalar Dependencias
       run: npm install
+
     - name: Executar Testes  
       run: npm test
+
+    - name: Gerar relatório allure
+      run: npm run report:generate
+      
+    - name: Publicar relatório no gh Pages
+      uses: peaceiris/actions-gh-pages@v4
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./public
