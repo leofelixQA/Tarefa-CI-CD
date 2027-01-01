@@ -9,7 +9,6 @@ module.exports = defineConfig({
       });
       return config;
     },
-    base: "/Tarefa-CI_CD",
     video: true
   },
 });
