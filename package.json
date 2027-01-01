@@ -1,12 +1,14 @@
 {
   "name": "ci-cd-teste-exemplo",
+  "homepage": "https://github.com/leofelixQA/Tarefa-CI-CD",
   "version": "1.0.0",
   "description": "Projeto simples para aulas de CI-CD",
   "main": "index.js",
   "scripts": {
     "test": "npx cypress run --browser electron",
     "report": "npx allure serve --clean allure-results",
-    "report:generate": "npx allure generate --clean allure-results --output allure-report"
+    "report:generate": "npx allure generate --clean allure-results --output allure-report",
+    "deploy": "gh-pages -d dist"
   },
   "repository": {
     "type": "git",
@@ -25,6 +27,7 @@
     "cypress": "^14.5.4"
   },
   "devDependencies": {
-    "allure-cypress": "^3.17.0"
+    "allure-cypress": "^3.17.0",
+    "gh-pages": "^6.3.0"
   }
 }
