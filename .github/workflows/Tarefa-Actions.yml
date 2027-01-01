@@ -24,9 +24,9 @@ jobs:
 
     - name: Gerar relatório allure
       run: npm run report:generate
-      
+
     - name: Publicar relatório no gh Pages
       uses: peaceiris/actions-gh-pages@v4
       with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./public
+       github_token: ${{ secrets.GITHUB_TOKEN }}
+       publish_dir: ./allure-report
